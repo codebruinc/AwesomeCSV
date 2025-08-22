@@ -82,6 +82,7 @@ Here are some awesome tools for dealing with CSV:
 ### Convert to or from CSV
 
 - [CSV to Table](https://github.com/vividvilla/csvtotable) - Convert CSV files to searchable and sortable HTML table.
+- [SchemaMap](https://schemamap.app) - Map CSV files to Shopify/Stripe schemas with smart auto-mapping and validation. Browser-only processing. ([Source](https://github.com/codebruinc/schemamap))
 
 ### CSV <-> JSON
 
